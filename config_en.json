@@ -26,6 +26,11 @@
       "height": 0.4,
       "radius": 0.0,
       "items": [
+        {
+          "category": "gid://shopify/Collection/608928432454",
+          "cateName": "Party Wear",
+          "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwwjurZyawlPAVXH97FebWVzWt72UPxbkIV9D2BcGz32vv-N7iLCDmUP5Epk6SgkMF_sLeyj7HgKAl8K3Cqm2pMK_jOcOIWpK3ugGji5bhq6vDsrNWPOa1L0Ywj9r8tcnW8mgebM4-BPGpDjKMcnF8GXdtYrtdKYEB2Edp0Bjo7gwLotzzvjYqVsw7vSY/s940/bannerImages.png"
+        },
          {
           "category": "gid://shopify/Collection/407413981411",
           "cateName": "New Arrivals",
